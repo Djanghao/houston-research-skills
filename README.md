@@ -1,4 +1,4 @@
-# houston-skills
+# houston-research-skills
 
 Agent skills for research work, each packaged for both Claude Code and Codex.
 
@@ -44,17 +44,17 @@ session cannot tell what has already been tried.
 ## Install
 
 ```bash
-git clone https://github.com/Djanghao/houston-skills ~/houston-skills
+git clone https://github.com/Djanghao/houston-research-skills ~/houston-research-skills
 
 # Claude Code — available from any directory
-ln -sfn ~/houston-skills/exp-compare/claude          ~/.claude/skills/exp-compare
-ln -sfn ~/houston-skills/research-repo-hygiene/claude ~/.claude/skills/research-repo-hygiene
+ln -sfn ~/houston-research-skills/exp-compare/claude          ~/.claude/skills/exp-compare
+ln -sfn ~/houston-research-skills/research-repo-hygiene/claude ~/.claude/skills/research-repo-hygiene
 
 # Codex — add pointers to the global instructions
 cat >> ~/.codex/AGENTS.md <<'EOF'
 For experiment image comparisons, follow
-~/houston-skills/exp-compare/codex/AGENTS.md
+~/houston-research-skills/exp-compare/codex/AGENTS.md
 For project structure and experiment hygiene, follow
-~/houston-skills/research-repo-hygiene/codex/AGENTS.md
+~/houston-research-skills/research-repo-hygiene/codex/AGENTS.md
 EOF
 ```
